@@ -1,5 +1,6 @@
 # figma-animation
-Figma animation demo exported as an MP4 file, showcasing smooth UI/UX transitions and interaction design.
+This repository contains a UI/UX animation designed in Figma and exported as a video.  
+A preview PNG is also included for a quick visual reference.
 
 # Figma Animation Demo
 
